@@ -1,6 +1,3 @@
-Welcome to the book_recommender wiki!
-Вот профессиональная Wiki для вашего проекта на GitHub, которую можно разместить в разделе `Wiki` репозитория или в файле `README.md`:
-
 ```markdown
 # 📚 Book Recommender System
 
